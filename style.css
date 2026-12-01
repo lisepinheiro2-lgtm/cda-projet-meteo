@@ -32,7 +32,7 @@ body {
   font-size: 0.700rem;
   margin-top: 0.5rem;
   padding: 0.5rem;
-  transform: translate(4px, 1.5rem);
+  transform: translate(4px, 2.5rem);
 }
 
 .weather-source a {
