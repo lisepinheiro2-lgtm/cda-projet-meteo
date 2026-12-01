@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Météo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="weather-panel">
+      <header class="weather-header">
+        <h1 id="city">Météo</h1>
+        <p id="clock"></p>
+      </header>      
+        <p id="date"></p>      
+        <p id="weather" class="is-loading">Chargement…</p>
+      <footer class="weather-source">
+        Données météo : <a href="https://open-meteo.com/">Open-Meteo</a>
+      </footer>
+    </main>
+    <script src="meteo.js"></script>
+  </body>
+
+</html>
